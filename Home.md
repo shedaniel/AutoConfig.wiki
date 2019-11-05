@@ -8,7 +8,7 @@ You can find a working example [here](https://github.com/shedaniel/AutoConfig/bl
 
 Add the dependency to your build.gradle.
 
-Latest version string: [![badge](https://api.bintray.com/packages/shedaniel/cloth-config-2/autoconfig1u/images/download.svg)](https://bintray.com/shedaniel/cloth-config-2/autoconfig1u/_latestVersion)
+Latest version string: [![badge](https://api.bintray.com/packages/shedaniel/autoconfig1u/autoconfig1u/images/download.svg)](https://bintray.com/shedaniel/autoconfig1u/autoconfig1u/_latestVersion)
 
 Latest Cloth Config: [Files](https://www.curseforge.com/minecraft/mc-mods/cloth-config/files)
 
