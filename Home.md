@@ -8,11 +8,12 @@ You can find a working example [here](https://github.com/shedaniel/AutoConfig/bl
 
 Add the dependency to your build.gradle.
 
-Latest version string: no good luck lat0r
+Latest version string: [![badge](https://api.bintray.com/packages/shedaniel/cloth-config-2/autoconfig1u/images/download.svg)](https://bintray.com/shedaniel/cloth-config-2/autoconfig1u/_latestVersion)
 
 ```groovy
 repositories {
     jcenter()
+    maven { url = "https://dl.bintray.com/shedaniel/cloth-config-2/" }
 }
 
 dependencies {
