@@ -10,10 +10,12 @@ Add the dependency to your build.gradle.
 
 Latest version string: [![badge](https://api.bintray.com/packages/shedaniel/cloth-config-2/autoconfig1u/images/download.svg)](https://bintray.com/shedaniel/cloth-config-2/autoconfig1u/_latestVersion)
 
+Latest Cloth Config: [Files](https://www.curseforge.com/minecraft/mc-mods/cloth-config/files)
+
 ```groovy
 repositories {
     jcenter()
-    maven { url = "https://dl.bintray.com/shedaniel/cloth-config-2/" }
+    maven { url "https://dl.bintray.com/shedaniel/autoconfig1u/" }
 }
 
 dependencies {
