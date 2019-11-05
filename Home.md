@@ -1,6 +1,6 @@
 ## Real life example
 
-You can find a working example [here](https://gitlab.com/sargunv-mc-mods/auto-config/tree/1.14/src/main/java/me/sargunvohra/mcmods/autoconfig1/example/ExampleConfig.java).
+You can find a working example [here](https://github.com/shedaniel/AutoConfig/blob/1.14/src/main/java/me/sargunvohra/mcmods/autoconfig1u/example/ExampleModMenuCompat.java).
 
 ![screenshot](https://i.imgur.com/Nw3I2yt.png)
 
@@ -12,7 +12,7 @@ Latest version string: no good luck lat0r
 
 ```groovy
 repositories {
-    maven { url = "https://maven.fabricmc.net/" }
+    jcenter()
 }
 
 dependencies {
