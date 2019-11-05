@@ -19,13 +19,11 @@ repositories {
 }
 
 dependencies {
-    modCompile "net.fabricmc:fabric:${project.fabric_version}"
     modCompile "me.shedaniel.cloth:config-2:${project.cloth_config_version}"
     modCompile "me.sargunvohra.mcmods:autoconfig1u:${project.auto_config_version}"
 
     // optional but recommended: jar-in-jar
     // make sure you're on Loom 0.2.1 or later
-    include "net.fabricmc:fabric:${project.fabric_version}"
     include "me.shedaniel.cloth:config-2:${project.cloth_config_version}"
     include "me.sargunvohra.mcmods:autoconfig1u:${project.auto_config_version}"
 
