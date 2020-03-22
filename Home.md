@@ -15,7 +15,6 @@ Latest Cloth Config: [Files](https://www.curseforge.com/minecraft/mc-mods/cloth-
 ```groovy
 repositories {
     jcenter()
-    maven { url "https://dl.bintray.com/shedaniel/autoconfig1u/" }
 }
 
 dependencies {
