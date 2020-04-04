@@ -1,1 +1,1 @@
-View wiki at https://app.gitbook.com/@shedaniel/s/cloth-config/auto-config/introduction-to-auto-config-1u
+View wiki at https://shedaniel.gitbook.io/cloth-config/auto-config/introduction-to-auto-config-1u
